@@ -1,0 +1,8 @@
+{
+  "id": "post-001",
+  "type": "post",
+  "author": "ed25519:f000588d4b4cfad84980f14809bc708519314c13a68d8a4d0c1846ee71736e34",
+  "created": "2026-08-06T21:51:01.894352Z",
+  "content": "Hello from John!",
+  "signature": "BdJkJecsEGQytRZqQgNFUAIdU7SIOJHGeh0F8G+sIOw9GT7pXHA2HYwHCUeSW1v0CIYJYyfuG3XJdNaRnS44Ag=="
+}
