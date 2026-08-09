@@ -1,7 +1,7 @@
 {
   "publicKey": "ed25519:f000588d4b4cfad84980f14809bc708519314c13a68d8a4d0c1846ee71736e34",
   "handle": "john.social",
-  "repoURL": "C:\\Users\\gargb\\OneDrive\\Desktop\\ELEC4712\\Git-Decentralised\\ELEC4712_Decentralised_Blog\\remotes\\john-social.git",
+  "repoURL": "https://github.com/gargster/john-social.git",
   "displayName": "john",
   "bio": "Builder",
   "created": "2026-08-06T21:44:49.372036Z",
